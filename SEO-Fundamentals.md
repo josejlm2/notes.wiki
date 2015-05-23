@@ -11,4 +11,9 @@
 
 ### Research your keywords
 1. [Google Adwords](http://adwords.google.com)
+
+
+### Local SEO
+1. [Google Plus Local](www.google.com/mybusiness‎)
+
    
